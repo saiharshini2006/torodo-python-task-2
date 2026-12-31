@@ -119,3 +119,20 @@ Your submission is accepted when all of these are true:
 - Is every number in your README copied from a real run, not typed by hand?
 
 Data notice: all data is synthetic and created for Torodo. The co-operative, villages, device, people and grower codes are fictional.
+
+
+## Python Program Explanation
+
+This project is developed using Python to process tea leaf machine export files.
+
+The program performs the following operations:
+
+1. Reads all KL3 files from the exports folder.
+2. Uses Python loops to process the files.
+3. Reads and counts the lines in each file.
+4. Checks records against validation rules.
+5. Separates valid and invalid records.
+6. Saves valid records into good_lines.csv.
+7. Saves invalid records with their error reasons into broken_lines.csv.
+
+The program automates data processing and helps identify incorrect records.
